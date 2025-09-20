@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="css.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+
+ <div class="hed-nav">
+        <header>
+            <div class="img-logo"></div>
+            <h1 class="h1-hed">Code Hub</h1>
+            
+        </header>
+        <nav>
+            <ul>
+              <li><a href="home.html"><i class="fa-solid fa-house"></i><span>Home</span></a></li>
+              <li><a href="Login.html"><i class="fas fa-sign-in-alt"></i><span>Login</span></a></li>
+                <li><a href="Books.html"><i class="fa-solid fa-book"></i><span>Books</span></a></li>
+                <li><a href="about.html"><i class="fa-solid fa-user"></i><span>About</span></a></li>
+                <li><a href="contant.html"><i class="fa-solid fa-phone"></i><span>Contact</span></a></li>
+            </ul>
+        </nav> 
+    </div>
+
+   
+  <main class="main-login">
+    
+    <div class="login-container">
+      <h2>Login</h2>
+      <form class="login-form" action="#" method="POST"onsubmit="window.location.href ='Books.html';return false">
+        <div class="input-group">
+          <label for="usemail">Username</label>
+          <input type="email" id="usemail" name="usemail" placeholder="Email" required>
+        </div>
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Password" required>
+        </div>  
+        
+        <button type="submit" class="login-btn">aLog In</button>
+        <div class="footer-links">
+          <a href="Books.html">Forgot Password?</a> | <a href="Books.html">skip</a>
+          
+        </div>
+      </form>
+    </div>
+  </main>
+  
+
+</body>
+</html>
